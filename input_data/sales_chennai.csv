@@ -1,0 +1,7 @@
+order_id,order_date,customer_name,product,amount
+ORD101,2026-12-01,  arun kumar ,Laptop,"₹55,000"
+ORD102,01/12/2026,Priya S,Mouse,800
+ORD102,01/12/2026,Priya S,Mouse,800
+ORD103,2026-12-02,,Keyboard,1500
+ORD104,,Karthik R,Monitor,12000
+ORD105,2026-12-02,Meena V,Headset,-500

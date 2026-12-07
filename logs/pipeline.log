@@ -1,0 +1,10 @@
+2026-12-07 11:13:31,612 - INFO - Starting Automated Sales Data Processing Pipeline...
+2026-12-07 11:13:31,613 - INFO - Reading file: input_data\sales_chennai.csv
+2026-12-07 11:13:31,640 - INFO - Reading file: input_data\sales_bangalore.xlsx
+2026-12-07 11:13:32,266 - INFO - Removed 1 duplicate records.
+2026-12-07 11:13:32,320 - INFO - Pipeline completed! Valid: 4, Rejected: 4
+2026-12-07 11:13:56,987 - INFO - Starting Automated Sales Data Processing Pipeline...
+2026-12-07 11:13:56,988 - INFO - Reading file: input_data\sales_chennai.csv
+2026-12-07 11:13:57,048 - INFO - Reading file: input_data\sales_bangalore.xlsx
+2026-12-07 11:13:57,847 - INFO - Removed 1 duplicate records.
+2026-12-07 11:13:57,914 - INFO - Pipeline completed! Valid: 4, Rejected: 4

@@ -1,0 +1,5 @@
+order_id,order_date,customer_name,product,amount,source_file,amount_clean,order_date_clean
+ORD103,2026-12-02,,Keyboard,1500,sales_chennai.csv,1500,2026-12-02
+ORD104,,Karthik R,Monitor,12000,sales_chennai.csv,12000,
+ORD105,2026-12-02,Meena V,Headset,-500,sales_chennai.csv,-500,2026-12-02
+ORD203,2026-12-02,Anitha M,Charger,0,sales_bangalore.xlsx,0,2026-12-02
